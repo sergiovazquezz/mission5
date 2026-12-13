@@ -20,9 +20,15 @@ export default function Hero() {
                 </p>
                 <a
                     href="#how-it-works"
-                    className="mt-6 inline-flex min-h-12 items-center gap-3 rounded-sm bg-signal px-5 font-bold text-on-signal hover:bg-signal-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+                    className="group mt-6 inline-flex min-h-12 items-center gap-3 rounded-sm bg-signal px-5 font-bold text-on-signal hover:bg-signal-hover focus-visible:bg-signal-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink motion-safe:transition-colors"
                 >
-                    See how it works <span aria-hidden="true">↓</span>
+                    See how it works
+                    <span
+                        aria-hidden="true"
+                        className="motion-safe:transition-transform motion-safe:group-hover:translate-y-1 motion-safe:group-focus-visible:translate-y-1"
+                    >
+                        ↓
+                    </span>
                 </a>
             </div>
 

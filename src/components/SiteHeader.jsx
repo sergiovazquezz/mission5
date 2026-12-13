@@ -12,13 +12,13 @@ export default function SiteHeader() {
                 <nav aria-label="Main" className="flex items-center gap-4 sm:gap-6">
                     <a
                         href="#how-it-works"
-                        className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+                        className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline-offset-4 hover:text-signal hover:underline focus-visible:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 motion-safe:transition-colors"
                     >
                         How it works
                     </a>
                     <a
                         href="#race-briefings"
-                        className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+                        className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline-offset-4 hover:text-signal hover:underline focus-visible:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 motion-safe:transition-colors"
                     >
                         Race briefings
                     </a>

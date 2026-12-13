@@ -44,15 +44,15 @@ export default function RaceBriefings() {
                         <h3 className="mt-2 text-xl leading-tight font-bold">{race}</h3>
                         <p className="mt-3 leading-relaxed text-muted">{summary}</p>
 
-                        <details className="group mt-5 rounded-md border border-line open:border-signal open:bg-paper">
-                            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-sm px-3 text-sm font-semibold hover:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
+                        <details className="group mt-5 rounded-md border border-line hover:border-signal open:border-signal open:bg-paper motion-safe:transition-colors motion-safe:slide-track-notes">
+                            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-sm px-3 text-sm font-semibold hover:text-signal focus-visible:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 motion-safe:transition-colors [&::-webkit-details-marker]:hidden">
                                 <span>
                                     Track notes<span className="sr-only"> for {race}</span>
                                 </span>
-                                <span aria-hidden="true" className="font-data text-base text-signal">
-                                    <span className="group-open:hidden">+</span>
-                                    <span className="hidden group-open:inline">−</span>
-                                </span>
+                                <span
+                                    aria-hidden="true"
+                                    className="mr-0.5 size-2 shrink-0 rotate-45 border-r-2 border-b-2 border-signal group-open:rotate-225 motion-safe:transition-transform"
+                                />
                             </summary>
                             <p className="px-3 pb-3 text-sm leading-relaxed text-muted">{notes}</p>
                         </details>

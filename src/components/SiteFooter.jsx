@@ -5,7 +5,7 @@ export default function SiteFooter() {
                 <p className="text-sm text-muted">Podium Picks</p>
                 <a
                     href="https://github.com/sergiovazquezz/mission4"
-                    className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2"
+                    className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline underline-offset-4 hover:text-signal focus-visible:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 motion-safe:transition-colors"
                 >
                     View project on GitHub
                 </a>
