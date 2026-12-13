@@ -1,0 +1,64 @@
+const briefings = [
+    {
+        race: "Monaco Grand Prix",
+        dates: "May 23–25",
+        summary: "Monaco’s narrow streets make overtaking difficult, even for a faster car.",
+        notes: "Start with the qualifying order. With so little space to pass, ask which drivers can hold their starting position through the pit stops.",
+    },
+    {
+        race: "British Grand Prix",
+        dates: "July 4–6",
+        summary: "Silverstone’s fast Maggots–Becketts sequence puts cornering speed in the spotlight.",
+        notes: "Look at who was quick through the high-speed corners in practice. Would you still pick the same top three if your favorite car was quickest only on the straights?",
+    },
+    {
+        race: "Italian Grand Prix",
+        dates: "September 5–7",
+        summary: "Monza pairs long straights with tight chicanes and heavy braking.",
+        notes: "Consider which cars are fast enough to draw alongside on the straight and stable enough under braking to finish the pass into the first chicane.",
+    },
+];
+
+export default function RaceBriefings() {
+    return (
+        <section
+            id="race-briefings"
+            aria-labelledby="race-briefings-title"
+            tabIndex={-1}
+            className="mx-auto max-w-track scroll-mt-6 px-page py-section focus-visible:outline-2 focus-visible:-outline-offset-2"
+        >
+            <h2 id="race-briefings-title" className="font-display text-4xl uppercase">
+                Race weekend briefings
+            </h2>
+            <p className="mt-3 max-w-xl leading-relaxed text-muted">
+                Three races from the 2025 calendar, with a different clue to
+                weigh before you pick a podium.
+            </p>
+
+            <ul role="list" className="mt-6 grid items-start gap-4 md:grid-cols-3">
+                {briefings.map(({ race, dates, summary, notes }) => (
+                    <li key={race} className="rounded-lg border border-line bg-panel p-5">
+                        <p className="font-data text-xs font-bold uppercase tracking-wider text-signal">
+                            {dates}
+                        </p>
+                        <h3 className="mt-2 text-xl leading-tight font-bold">{race}</h3>
+                        <p className="mt-3 leading-relaxed text-muted">{summary}</p>
+
+                        <details className="group mt-5 rounded-md border border-line open:border-signal open:bg-paper">
+                            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-sm px-3 text-sm font-semibold hover:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
+                                <span>
+                                    Track notes<span className="sr-only"> for {race}</span>
+                                </span>
+                                <span aria-hidden="true" className="font-data text-base text-signal">
+                                    <span className="group-open:hidden">+</span>
+                                    <span className="hidden group-open:inline">−</span>
+                                </span>
+                            </summary>
+                            <p className="px-3 pb-3 text-sm leading-relaxed text-muted">{notes}</p>
+                        </details>
+                    </li>
+                ))}
+            </ul>
+        </section>
+    );
+}

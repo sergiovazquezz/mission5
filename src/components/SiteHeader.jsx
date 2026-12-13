@@ -16,6 +16,12 @@ export default function SiteHeader() {
                     >
                         How it works
                     </a>
+                    <a
+                        href="#race-briefings"
+                        className="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+                    >
+                        Race briefings
+                    </a>
                 </nav>
             </div>
         </header>
