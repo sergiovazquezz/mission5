@@ -1,29 +1,36 @@
 @import "tailwindcss";
 
 @theme {
-    --color-paper: #f8f6ef;
-    --color-panel: #fffdf7;
-    --color-ink: #181a17;
-    --color-muted: #565950;
-    --color-line: #d6d4c9;
-    --color-signal: #f8d448;
-    --color-signal-hover: #ffe372;
+    --color-paper: #f7f5f2;
+    --color-panel: #fffdfb;
+    --color-ink: #17181c;
+    --color-muted: #55545e;
+    --color-line: #dcd8d5;
+    --color-signal: #b32722;
+    --color-signal-hover: #931d1a;
+    --color-on-signal: #fff;
+    --color-board: #191a20;
+    --color-board-ink: #f8f6f4;
+    --color-board-line: #414049;
+    --color-podium: #32333b;
 
     --font-display: Impact, "Arial Narrow", "Roboto Condensed", sans-serif;
     --font-body: system-ui, sans-serif;
     --font-data: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    --text-display: clamp(3rem, 7vw, 6rem);
 
     --spacing-page: clamp(1.25rem, 4vw, 3rem);
     --spacing-section: clamp(3rem, 7vw, 6rem);
+    --spacing-layout: clamp(1.75rem, 4vw, 3.5rem);
     --container-track: 76rem;
 }
 
 @utility checkered-strip {
     background-image: conic-gradient(
         var(--color-ink) 25%,
-        var(--color-signal) 0 50%,
+        var(--color-panel) 0 50%,
         var(--color-ink) 0 75%,
-        var(--color-signal) 0
+        var(--color-panel) 0
     );
     background-size: 1rem 1rem;
 }

@@ -25,11 +25,14 @@ export default function HowItWorks() {
                 <h2 id="how-it-works-title" className="font-display text-4xl uppercase">
                     How it works
                 </h2>
-                <ol className="mt-6 space-y-4 pl-6 marker:font-data marker:font-bold">
-                    {steps.map(({ title, description }) => (
-                        <li key={title} className="pl-2">
-                            <h3 className="text-lg font-bold">{title}</h3>
-                            <p className="mt-1 leading-relaxed text-muted">{description}</p>
+                <ol role="list" className="mt-6 grid gap-4 md:grid-cols-3">
+                    {steps.map(({ title, description }, index) => (
+                        <li key={title} className="rounded-lg border border-line bg-paper p-5">
+                            <span aria-hidden="true" className="font-data text-sm font-bold text-signal">
+                                0{index + 1}
+                            </span>
+                            <h3 className="mt-3 text-lg leading-tight font-bold">{title}</h3>
+                            <p className="mt-2 leading-relaxed text-muted">{description}</p>
                         </li>
                     ))}
                 </ol>
