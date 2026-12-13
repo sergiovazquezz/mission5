@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+@theme {
+    --color-paper: #f8f6ef;
+    --color-panel: #fffdf7;
+    --color-ink: #181a17;
+    --color-muted: #565950;
+    --color-line: #d6d4c9;
+    --color-signal: #f8d448;
+    --color-signal-hover: #ffe372;
+
+    --font-display: Impact, "Arial Narrow", "Roboto Condensed", sans-serif;
+    --font-body: system-ui, sans-serif;
+    --font-data: ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+    --spacing-page: clamp(1.25rem, 4vw, 3rem);
+    --spacing-section: clamp(3rem, 7vw, 6rem);
+    --container-track: 76rem;
+}
+
+@utility checkered-strip {
+    background-image: conic-gradient(
+        var(--color-ink) 25%,
+        var(--color-signal) 0 50%,
+        var(--color-ink) 0 75%,
+        var(--color-signal) 0
+    );
+    background-size: 1rem 1rem;
+}
