@@ -1,16 +1,21 @@
-# React + Vite
+# Podium Picks Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The landing page for: Pick a Grand Prix from the 2025 season, save your podium prediction, and
+reveal the results to see what you got right.
 
-Currently, two official plugins are available:
+## Use of AI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I used the Codex CLI.
 
-## React Compiler
+- Add a dark mode using tailwind as well as localStorage and taking into account the users default
+  preferences.
+- Add a drop down animation to the Track Notes section. Take into account reduced motion
+  preferences.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Autopsy
 
-## Expanding the ESLint configuration
+1. I used the system preference as the default theme and saved manual choices in localStorage. The
+   page matches the users system theme on the first visit and remembers their choice after a reload.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. I used html elements `<details>` and `<summary>` for the track notes. The browser handles
+   opening, closing, so there is no React state to manage.
