@@ -32,6 +32,20 @@
     --spacing-section: clamp(3rem, 7vw, 6rem);
     --spacing-layout: clamp(1.75rem, 4vw, 3.5rem);
     --container-track: 76rem;
+
+    --animate-hero-entrance: hero-entrance 420ms ease-out;
+
+    @keyframes hero-entrance {
+        from {
+            opacity: 0;
+            translate: 0 0.625rem;
+        }
+
+        to {
+            opacity: 1;
+            translate: 0 0;
+        }
+    }
 }
 
 @utility checkered-strip {

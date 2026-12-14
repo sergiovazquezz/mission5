@@ -4,7 +4,7 @@ export default function Hero() {
     return (
         <section
             aria-labelledby="hero-title"
-            className="mx-auto grid max-w-track items-center gap-layout px-page py-section md:grid-cols-2"
+            className="mx-auto grid max-w-track items-center gap-layout px-page py-section md:grid-cols-2 motion-safe:animate-hero-entrance"
         >
             <div>
                 <p className="font-data text-xs font-semibold uppercase tracking-widest text-muted dark:text-night-muted">
