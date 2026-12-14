@@ -30,31 +30,31 @@ export default function RaceBriefings() {
             <h2 id="race-briefings-title" className="font-display text-4xl uppercase">
                 Race weekend briefings
             </h2>
-            <p className="mt-3 max-w-xl leading-relaxed text-muted">
+            <p className="mt-3 max-w-xl leading-relaxed text-muted dark:text-night-muted">
                 Three races from the 2025 calendar, with a different clue to
                 weigh before you pick a podium.
             </p>
 
             <ul role="list" className="mt-6 grid items-start gap-4 md:grid-cols-3">
                 {briefings.map(({ race, dates, summary, notes }) => (
-                    <li key={race} className="rounded-lg border border-line bg-panel p-5">
-                        <p className="font-data text-xs font-bold uppercase tracking-wider text-signal">
+                    <li key={race} className="rounded-lg border border-line bg-panel p-5 dark:border-night-line dark:bg-night-panel">
+                        <p className="font-data text-xs font-bold uppercase tracking-wider text-signal dark:text-night-signal">
                             {dates}
                         </p>
                         <h3 className="mt-2 text-xl leading-tight font-bold">{race}</h3>
-                        <p className="mt-3 leading-relaxed text-muted">{summary}</p>
+                        <p className="mt-3 leading-relaxed text-muted dark:text-night-muted">{summary}</p>
 
-                        <details className="group mt-5 rounded-md border border-line hover:border-signal open:border-signal open:bg-paper motion-safe:transition-colors motion-safe:slide-track-notes">
-                            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-sm px-3 text-sm font-semibold hover:text-signal focus-visible:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 motion-safe:transition-colors [&::-webkit-details-marker]:hidden">
+                        <details className="group mt-5 rounded-md border border-line hover:border-signal open:border-signal open:bg-paper dark:border-night-line dark:hover:border-night-signal dark:open:border-night-signal dark:open:bg-night motion-safe:transition-colors motion-safe:slide-track-notes">
+                            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-sm px-3 text-sm font-semibold hover:text-signal focus-visible:text-signal focus-visible:outline-2 focus-visible:outline-offset-2 dark:hover:text-night-signal dark:focus-visible:text-night-signal motion-safe:transition-colors [&::-webkit-details-marker]:hidden">
                                 <span>
                                     Track notes<span className="sr-only"> for {race}</span>
                                 </span>
                                 <span
                                     aria-hidden="true"
-                                    className="mr-0.5 size-2 shrink-0 rotate-45 border-r-2 border-b-2 border-signal group-open:rotate-225 motion-safe:transition-transform"
+                                    className="mr-0.5 size-2 shrink-0 rotate-45 border-r-2 border-b-2 border-signal group-open:rotate-225 dark:border-night-signal motion-safe:transition-transform"
                                 />
                             </summary>
-                            <p className="px-3 pb-3 text-sm leading-relaxed text-muted">{notes}</p>
+                            <p className="px-3 pb-3 text-sm leading-relaxed text-muted dark:text-night-muted">{notes}</p>
                         </details>
                     </li>
                 ))}

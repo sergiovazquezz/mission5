@@ -6,7 +6,7 @@ import SiteHeader from "./components/SiteHeader.jsx";
 
 export default function App() {
     return (
-        <div id="top" className="flex min-h-screen flex-col bg-paper font-body text-ink">
+        <div id="top" className="flex min-h-screen flex-col font-body text-ink dark:text-night-ink">
             <SiteHeader />
             <main className="grow">
                 <Hero />

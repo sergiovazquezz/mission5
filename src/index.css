@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
     --color-paper: #f7f5f2;
     --color-panel: #fffdfb;
@@ -13,6 +15,13 @@
     --color-board-ink: #f8f6f4;
     --color-board-line: #414049;
     --color-podium: #32333b;
+    --color-night: #131419;
+    --color-night-panel: #212228;
+    --color-night-ink: #f6f3f1;
+    --color-night-muted: #c6c1c9;
+    --color-night-line: #4b4a53;
+    --color-night-signal: #ff8077;
+    --color-night-signal-hover: #ffa59e;
 
     --font-display: Impact, "Arial Narrow", "Roboto Condensed", sans-serif;
     --font-body: system-ui, sans-serif;
